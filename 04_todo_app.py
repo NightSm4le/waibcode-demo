@@ -1,9 +1,3 @@
-"""
-Простой ToDo List на Python (без базы данных)
-Запущен: вабкодинг для GitHub портфолио
-Услуга на Fiverr/Upwork: "ToDo приложение за 1 день - $40"
-"""
-
 import os
 import json
 
